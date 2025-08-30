@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sign Up - My To-Do List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="auth-page">
+    <div class="form-container">
+      <h2>Buat Akun Baru</h2>
+
+      <form action="dashboard.html" method="get">
+       
+        <div class="input-group">
+          <label>Nama Lengkap</label>
+          <input type="text" required />
+        </div>
+        <div class="input-group">
+          <label>Email</label>
+          <input type="email" required />
+        </div>
+        <div class="input-group">
+          <label>Nomor HP</label>
+          <input type="tel" required />
+        </div>
+
+       
+        <div class="input-group">
+          <label>Password</label>
+          <input type="password" required />
+        </div>
+        <div class="input-group">
+          <label>Konfirmasi Password</label>
+          <input type="password" required />
+        </div>
+
+      
+        <div class="input-group">
+          <label>Jenis Kelamin</label>
+          <select>
+            <option>Laki-laki</option>
+            <option>Perempuan</option>
+            <option>Lainnya</option>
+          </select>
+        </div>
+        <div class="input-group">
+          <label>Tanggal Lahir</label>
+          <input type="date" />
+        </div>
+        <div class="input-group">
+          <label>Alamat</label>
+          <textarea rows="3"></textarea>
+        </div>
+
+        
+        <div class="checkbox-group">
+          <input type="checkbox" required />
+          <span>Saya setuju dengan Privacy Policy</span>
+        </div>
+        <div class="checkbox-group">
+          <input type="checkbox" required />
+          <span>I'm not a robot 🤖</span>
+        </div>
+
+        
+        <button type="submit" class="btn">Daftar</button>
+        <p>Sudah punya akun? <a href="login.html">Login</a></p>
+
+        
+        <div class="social-login">
+          <p>Atau daftar dengan:</p>
+          <button class="btn-social google">Google</button>
+          <button class="btn-social facebook">Facebook</button>
+          <button class="btn-social apple">Apple</button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>

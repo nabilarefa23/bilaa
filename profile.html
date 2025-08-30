@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edit Profil - My To-Do List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-left">
+        <h1 class="app-name">My To-Do List</h1>
+      </div>
+      <div class="nav-right">
+        <a href="dashboard.html" class="btn-nav">Dashboard</a>
+        <a href="profile.html" class="btn-nav active">Edit Profil</a>
+        <a href="index.html" class="btn-nav logout">Logout</a>
+      </div>
+    </nav>
+
+    <div class="form-container">
+      <h2>Edit Profil</h2>
+      <form>
+        <div class="input-group">
+          <label>Nama Lengkap</label>
+          <input type="text" placeholder="Masukkan nama lengkap" />
+        </div>
+        <div class="input-group">
+          <label>Email</label>
+          <input type="email" placeholder="Masukkan email" />
+        </div>
+        <div class="input-group">
+          <label>Nomor HP</label>
+          <input type="tel" placeholder="Masukkan nomor HP" />
+        </div>
+        <div class="input-group">
+          <label>Jenis Kelamin</label>
+          <select>
+            <option>Laki-laki</option>
+            <option>Perempuan</option>
+            <option>Lainnya</option>
+          </select>
+        </div>
+        <div class="input-group">
+          <label>Tanggal Lahir</label>
+          <input type="date" />
+        </div>
+        <div class="input-group">
+          <label>Alamat</label>
+          <textarea placeholder="Masukkan alamat lengkap"></textarea>
+        </div>
+        <div class="input-group">
+          <label>Password Baru</label>
+          <input type="password" placeholder="Masukkan password baru" />
+        </div>
+        <div class="input-group">
+          <label>Konfirmasi Password</label>
+          <input type="password" placeholder="Konfirmasi password baru" />
+        </div>
+        <button type="submit" class="btn-primary">Simpan Perubahan</button>
+      </form>
+    </div>
+  </body>
+</html>

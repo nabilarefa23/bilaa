@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Dashboard - My To-Do List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="dashboard-page">
+    <header class="navbar">
+      <h1>My To-Do List 💖</h1>
+      <div class="nav-right">
+        <img src="Image1.jpeg" alt="profile" class="profile-pic" />
+        <span class="username">Hai, Nabila!</span>
+        <a href="profile.html" class="nav-link">Edit Profil</a>
+        <a href="index.html" class="nav-link">Logout</a>
+      </div>
+    </header>
+
+    <section class="task-input">
+      <input type="text" placeholder="Tambah tugas baru..." />
+      <button class="btn">+ Add Task</button>
+    </section>
+
+    <section class="task-filter">
+      <button class="btn-outline">Semua</button>
+      <button class="btn-outline">Selesai</button>
+      <button class="btn-outline">Belum Selesai</button>
+      <select>
+        <option>Urutkan: Tanggal</option>
+        <option>Prioritas</option>
+      </select>
+    </section>
+
+    <section class="task-list">
+      <div class="task-card">
+        <input type="checkbox" />
+        <div class="task-content">
+          <h3>Belajar HTML & CSS</h3>
+          <p>Deadline: 20 Agustus 2025</p>
+        </div>
+        <div class="task-actions">
+          <button class="btn-small">✏️</button>
+          <button class="btn-small">🗑</button>
+        </div>
+      </div>
+
+      <div class="task-card">
+        <input type="checkbox" />
+        <div class="task-content">
+          <h3>Belanja kebutuhan rumah</h3>
+          <p>Prioritas: Medium</p>
+        </div>
+        <div class="task-actions">
+          <button class="btn-small">✏️</button>
+          <button class="btn-small">🗑</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <p>Total tugas: 2</p>
+      <p>Selesai: 2</p>
+      <div class="progress-bar">
+        <div class="progress" style="width: 100%"></div>
+      </div>
+    </section>
+  </body>
+</html>
